@@ -1,0 +1,17 @@
+{
+  "name": "sp-travel-fleet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SP Travel fleet booking starter",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "qrcode": "^1.5.4",
+    "dotenv": "^16.4.7"
+  }
+}
